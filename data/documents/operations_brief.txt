@@ -1,0 +1,15 @@
+Northwind Analytics operations brief for May 2025. This note collects facts that already live in other company documents. It is written as short blocks so a reader can see where one subject ends and the next subject begins. It is not a replacement for the source policy.
+
+Paid time off changed last year. In 2024 the company raised paid annual leave from 15 days to 18 days. The January 2023 handbook still says 15 days, and that sentence is out of date. The current rule is in the 2024 leave policy: full-time employees receive 18 days of paid annual leave each calendar year. Carry-over remains capped at 5 days. New hires still cannot use annual leave during the first 90 days.
+
+The Atlas CRM plans did not change price in this brief. Starter remains $29 per user per month and allows 100 API requests per minute. Growth remains $59 per user per month and allows 1000 API requests per minute. Enterprise remains custom priced and allows 5000 API requests per minute. Support should quote the product guide when a customer asks for a rate-limit increase. Error RATE-429 means the tenant crossed the limit for its plan.
+
+Travel costs are still governed by the February 2024 expense policy. The domestic hotel cap is $220 per night before tax. The international hotel cap is $300 per night before tax. The meal allowance is $75 per person per day. These caps are employee travel limits. They are not Atlas CRM API limits, and they are not customer refund rules.
+
+Customer billing has its own 30-day rule. A customer may have the first Atlas CRM invoice reversed if the account is canceled within 30 days. That satisfaction guarantee is described in the product guide and the customer FAQ. An employee expense report is also due within 30 days of a trip, which is a different 30-day rule. Do not describe the employee deadline as a customer refund.
+
+Single sign-on is available on Growth and Enterprise only. Version 4.2, released on March 12, 2025, added Okta. Azure AD and Google Workspace were already supported in the 2024 product guide. Starter customers who ask for Okta need a plan upgrade. Deactivating a person in Okta does not by itself stop the Atlas seat charge.
+
+Finance closed 2024 with Q4 revenue of $5.8 million and a year-end headcount of 186 employees. Net revenue retention for Q4 was 112 percent. Those figures are in the quarterly finance extract. They are not a forecast for 2025. The forecasting assistant in Atlas CRM 4.2 is a product feature for customers, not the source of Northwind's own finance numbers.
+
+Outlook sync remains the main support pain point. Mailboxes larger than 25 GB fail with SYNC-TIMEOUT. Archive mail below 25 GB and reconnect. A separate sign-in complaint, AUTH-401, means the access token expired after 60 minutes. Refresh it at the auth refresh endpoint. Resetting an employee password is the remedy for a Northwind VPN problem, not for AUTH-401 and not for a 30 GB mailbox.

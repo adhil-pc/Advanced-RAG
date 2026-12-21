@@ -1,0 +1,27 @@
+# Travel and Expense Policy
+
+Northwind Analytics finance team published this expense policy on February 1, 2024. It covers employees who travel for customer meetings, conferences, and internal offsites. It does not set product prices or customer refund rules. A customer who wants money back for Atlas CRM should be sent to the customer FAQ and the product guide, not to this policy.
+
+## Flights
+
+Flights shorter than 6 hours are economy only. Flights of 6 hours or longer may be booked in premium economy when a director approves the upgrade before purchase. Business class requires written approval from the chief financial officer. Employees should book at least 14 days before departure when the trip was already on the calendar. Same-week bookings are allowed for a customer emergency and must be noted on the expense report.
+
+## Hotels
+
+The domestic hotel cap is $220 per night before tax. The international hotel cap is $300 per night before tax. A night above the cap needs director approval attached to the report. Resort fees must be included when the employee checks the cap. The cap is a maximum, not a target. Employees should choose a reasonable hotel near the work site.
+
+## Meals and Entertainment
+
+The meal allowance is $75 per person per day. Alcohol is allowed only with a client meal and must stay inside the same daily allowance. Client entertainment above $150 needs vice president approval before the event. A team meal with no client is not entertainment. It is charged to the meal allowance. Tips should stay near 20 percent and are part of the $75 daily limit.
+
+## Corporate Cards and Reports
+
+A corporate card is issued after 90 days of employment. The onboarding guide calls this the end of probation. Employees still in the first 90 days pay with a personal card and request reimbursement. Expense reports must be submitted within 30 days of the trip. Finance pays an approved reimbursement within 14 days of approval. A report submitted after 30 days needs a note from the department director or it is declined.
+
+Receipts are required for any expense of $25 or more. The report must name the customer or the internal project. Missing names are returned to the employee.
+
+## What This Policy Does Not Cover
+
+The $600 yearly wellness stipend is a benefit, not an expense reimbursement. The amount and the rules are in the benefits guide. Home internet is not reimbursed. Customer refunds, invoice reversals, and the 30-day satisfaction guarantee are customer-billing topics. They are not employee expenses. API rate limits, hotel caps, and leave balances are three different limits and should not be quoted interchangeably.
+
+Questions about this policy go to expenses@northwind.example.

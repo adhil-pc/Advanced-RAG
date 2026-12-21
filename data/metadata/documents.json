@@ -1,0 +1,98 @@
+{
+  "hr_leave_policy.txt": {
+    "title": "Employee Leave Policy",
+    "department": "Human Resources",
+    "document_type": "policy",
+    "year": "2024",
+    "category": "leave",
+    "source": "hr_portal"
+  },
+  "employee_handbook.pdf": {
+    "title": "Employee Handbook",
+    "department": "Human Resources",
+    "document_type": "handbook",
+    "year": "2023",
+    "category": "workplace",
+    "source": "hr_portal"
+  },
+  "benefits_guide.docx": {
+    "title": "Employee Benefits Guide",
+    "department": "Human Resources",
+    "document_type": "benefits",
+    "year": "2024",
+    "category": "benefits",
+    "source": "benefits_team"
+  },
+  "onboarding_guide.docx": {
+    "title": "New Hire Onboarding Guide",
+    "department": "Human Resources",
+    "document_type": "onboarding",
+    "year": "2024",
+    "category": "onboarding",
+    "source": "people_team"
+  },
+  "product_atlas_guide.pdf": {
+    "title": "Atlas CRM Product Guide",
+    "department": "Product",
+    "document_type": "product_guide",
+    "year": "2024",
+    "category": "product",
+    "source": "product_docs"
+  },
+  "atlas_release_notes.txt": {
+    "title": "Atlas CRM 4.2 Release Notes",
+    "department": "Product",
+    "document_type": "release_notes",
+    "year": "2025",
+    "category": "releases",
+    "source": "product_docs"
+  },
+  "technical_troubleshooting.txt": {
+    "title": "Atlas CRM Technical Troubleshooting",
+    "department": "Customer Support",
+    "document_type": "troubleshooting",
+    "year": "2025",
+    "category": "technical_support",
+    "source": "support_kb"
+  },
+  "customer_faq.csv": {
+    "title": "Atlas CRM Customer FAQ",
+    "department": "Customer Support",
+    "document_type": "faq",
+    "year": "2025",
+    "category": "faq",
+    "source": "customer_faq"
+  },
+  "finance_quarterly.csv": {
+    "title": "Quarterly Finance Extract",
+    "department": "Finance",
+    "document_type": "financial_report",
+    "year": "2024",
+    "category": "finance",
+    "source": "finance_system"
+  },
+  "expense_policy.txt": {
+    "title": "Travel and Expense Policy",
+    "department": "Finance",
+    "document_type": "policy",
+    "year": "2024",
+    "category": "expenses",
+    "source": "finance_policy"
+  },
+  "it_security_policy.txt": {
+    "title": "Information Security Policy",
+    "department": "Information Technology",
+    "document_type": "policy",
+    "year": "2024",
+    "category": "security",
+    "source": "security_policy"
+  },
+  "operations_brief.txt": {
+    "title": "May 2025 Operations Brief",
+    "department": "Operations",
+    "document_type": "operations_brief",
+    "year": "2025",
+    "category": "operations",
+    "source": "operations_brief"
+  }
+}

@@ -1,0 +1,33 @@
+# Information Security Policy
+
+Northwind Analytics information security published this policy on March 1, 2024. Every employee and contractor with a Northwind account must follow it. The policy covers human access to company systems. Customer API errors for Atlas CRM are documented in the technical troubleshooting guide. Use that guide for AUTH-401 and AUTH-403 on the product API. Use this policy when a Northwind employee cannot access email, the VPN, or an internal admin tool.
+
+## Passwords and Multi-Factor Authentication
+
+Employee passwords must be at least 14 characters. Passwords must not be reused from a personal account. Multi-factor authentication is required on email, the HR portal, the finance system, and the VPN. SMS is not an approved second factor. Use the company authenticator application or a hardware key.
+
+If an employee is repeatedly signed out of email or the VPN, confirm that multi-factor authentication is still enrolled and reset the password in the identity portal. That reset repairs human logins. It does not repair an Atlas CRM integration that is failing with AUTH-401. API access tokens are refreshed through the product API, not through the employee password portal.
+
+## Devices
+
+Company laptops are encrypted before they are given to an employee. The standard onboarding laptop is the Dell Latitude 5450, and disk encryption is turned on by information technology before day 1. Employees must not turn encryption off. A personal computer may not store customer exports. Customer exports stay on the company laptop or in the approved cloud tenant.
+
+A lost or stolen laptop must be reported within 1 hour to security@northwind.example. Information technology will start a remote wipe. The employee should also tell the manager. Do not wait until the next business day.
+
+## Network Access
+
+The VPN is required for internal admin tools, the finance system, and the HR portal when an employee is off the office network. The public Atlas CRM cloud application used by customers does not require the Northwind VPN. An employee who is only using Atlas CRM as a customer demo can sign in without the VPN. An employee who is using the internal billing console must use the VPN.
+
+Guest wifi in the office is isolated from internal systems. Visitors do not receive VPN accounts.
+
+## API Keys and Customer Data
+
+Employee-held API keys for Atlas CRM administration are stored in the company vault. Keys must not be sent by email or pasted into a chat. A key that was exposed is revoked the same day and replaced. Customer conversation exports are retained only for the period allowed by the customer's plan. The product guide lists those retention periods.
+
+## Incidents
+
+A security incident includes a lost laptop, a leaked key, a suspected phishing success, and any unexpected export of customer data. Report the incident within 1 hour to security@northwind.example. Include the time, the systems involved, and whether customer data may have left the company. Do not try to investigate alone before the first report. Quarterly access reviews remove accounts that are no longer needed. Managers must answer the review within 10 business days.
+
+## Remote Work
+
+Remote work does not relax this policy. The employee handbook allows up to 3 remote days each week. On those days the VPN rule above still applies to internal tools. Leave requests and expense reports are business processes and are not security exceptions.

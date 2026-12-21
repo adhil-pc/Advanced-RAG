@@ -1,0 +1,39 @@
+# Employee Leave Policy
+
+Northwind Analytics published this leave policy on January 15, 2024. It replaces the annual-leave numbers in the January 2023 employee handbook. If a manager finds a conflict, this 2024 policy is the source of truth for time off. The policy applies to full-time employees in the United States. Contractors follow the agreement in their statement of work, not this policy.
+
+## Annual Leave
+
+Full-time employees receive 18 days of paid annual leave each calendar year. The balance is available on January 1. Employees who join after January 1 receive a prorated balance for the remaining months, rounded to the nearest half day. Part-time employees who work at least 20 hours a week receive a prorated balance based on their scheduled hours. Annual leave is meant for vacation, personal errands, and rest. It is not the same benefit as sick leave.
+
+Employees may carry over a maximum of 5 unused annual-leave days into the next calendar year. Carried days expire on March 31. Days above the 5-day carry-over cap are removed on January 1 and are not paid out. Northwind does not pay unused annual leave during employment. At the end of employment, unused annual leave is paid only when state law requires it.
+
+## Sick Leave
+
+Full-time employees receive 10 days of paid sick leave each calendar year. Sick leave covers the employee's own illness, medical appointments, and the care of a sick child or parent. A manager may ask for a note from a clinician when sick leave lasts more than 3 consecutive workdays. Unused sick leave does not carry over and is not paid out.
+
+## Probation
+
+During the first 90 days of employment, an employee may use sick leave but may not use annual leave. The probation period is also called the introductory period in the onboarding guide. A manager may approve unpaid time off during probation for a documented emergency. Parental leave is available after probation unless a state law starts the entitlement sooner.
+
+## Notice and Approval
+
+Leave longer than 3 consecutive workdays needs manager approval 10 business days in advance. Leave of 3 workdays or less needs approval 2 business days in advance when the absence is planned. Sudden illness does not need advance approval, but the employee must message the manager before the start of core hours. Core hours are defined in the employee handbook as 10:00 to 15:00 local time.
+
+Managers record approved leave in the HR portal before the time off starts. The portal rejects a request that would make the annual-leave balance negative. An employee who is over the balance may ask for unpaid leave. Unpaid leave of more than 5 consecutive workdays also needs Human Resources approval.
+
+## Parental Leave
+
+Eligible employees receive 12 weeks of parental leave for the birth or adoption of a child. The employee must have completed probation before the leave starts, unless a state law says otherwise. Benefits continues the medical plan during parental leave if the employee continues to pay the normal premium. The benefits guide explains a separate pay rule: Northwind tops up salary to 100 percent for the first 8 weeks of the 12-week parental leave. The remaining 4 weeks are unpaid unless the employee uses annual leave for those weeks.
+
+The employee should tell Human Resources at least 30 days before the expected start date. Human Resources will confirm the return date and the benefits premium in writing.
+
+## Other Leave
+
+Bereavement leave is 5 paid days for the death of a spouse, child, parent, or sibling. Jury duty is paid for up to 10 workdays after the employee shares the summons. Northwind observes 8 company holidays each year. Company holidays are not deducted from the 18-day annual-leave balance.
+
+## Examples
+
+A full-time employee who starts on July 1 receives 9 days of annual leave for that calendar year. That employee cannot take those days until the 90-day probation period ends. A full-time employee who ends the year with 7 unused annual-leave days keeps 5 days and loses 2 days on January 1. A new parent who wants full pay for the whole parental leave can apply 4 annual-leave days to the unpaid portion only after the first 8 weeks of company pay top-up.
+
+Questions about this policy go to leave@northwind.example. Questions about premiums and the 401k match go to the benefits team, not to the leave desk.

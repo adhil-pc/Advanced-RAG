@@ -1,0 +1,35 @@
+# Atlas CRM Technical Troubleshooting
+
+This support article was updated on April 2, 2025. It explains the error codes that customer support and technical account managers see most often. Plan prices, retention periods, and the feature matrix live in the 2024 product guide. This article tells an engineer what to do when a call or an API request fails.
+
+The API base URL is https://api.atlas-crm.example/v1. Every request must send the access token in the Authorization header as "Bearer" followed by the token. The tenant id belongs in the header X-Atlas-Tenant. A missing tenant header returns error TENANT-400 and is not an authentication failure.
+
+## AUTH-401 Expired Token
+
+Error AUTH-401 means the access token has expired. Access tokens last 60 minutes. Refresh tokens last 30 days. The client should recover by sending the refresh token to POST https://api.atlas-crm.example/v1/auth/refresh. The JSON body contains one field, refresh_token. A successful response contains a new access token and a new refresh token. The client must store the new refresh token and discard the old one.
+
+Customers sometimes describe AUTH-401 in everyday language. They say the app kicked them out, the session died, or they have to sign in again after the token went stale. Those reports still map to AUTH-401 when the user was previously signed in and the API calls had been working. Do not reset the person's password for AUTH-401. A password reset is the remedy for AUTH-403, which means the credentials themselves were rejected.
+
+If the refresh token is older than 30 days, the refresh call also returns AUTH-401. In that case the user must sign in with the identity provider or with an Atlas password. Signing in issues a new refresh token.
+
+## AUTH-403 Invalid Credentials
+
+Error AUTH-403 means the password, SSO assertion, or API key was rejected. For a human login, reset the password in the identity portal and confirm that multi-factor authentication is enrolled. For an API key, revoke the old key and create a new key under Settings, then Developers. API keys are not refreshed with the AUTH-401 endpoint.
+
+## SYNC-TIMEOUT Outlook Mailbox
+
+Error SYNC-TIMEOUT means Outlook sync stopped because the mailbox is larger than 25 GB. This is the known issue recorded in the Atlas CRM 4.2 release notes of March 12, 2025. The connector times out while listing messages and keeps the previous sync. The workaround is to archive mail until the mailbox is under 25 GB, then reconnect Outlook from Settings, then Email. A mailbox of 30 GB will fail. A mailbox of 20 GB is under the limit and should sync. Password resets and token refreshes do not repair SYNC-TIMEOUT.
+
+## RATE-429 Plan Limit
+
+Error RATE-429 means the client exceeded the API rate limit for its plan. The 2024 product guide sets those limits. Starter allows 100 API requests per minute. Growth allows 1000 API requests per minute. Enterprise allows 5000 API requests per minute. The response includes a Retry-After header. The value is the number of seconds the client should wait before the next request. Retrying immediately will extend the block. The limit is counted per tenant, not per user.
+
+## IMPORT-413 File Too Large
+
+Error IMPORT-413 means the CSV has more rows than the current import cap. After version 4.2 the cap is 50,000 rows per file. The older 10,000-row cap from the 2024 product guide is retired. Split the file and submit the pieces one at a time.
+
+## Support Hours
+
+Support hours depend on the plan. Starter support is available on weekdays from 08:00 to 18:00 US Eastern. Growth support is available 24 hours a day, 5 days a week, and is closed Saturday and Sunday. Enterprise support is available 24 hours a day, 7 days a week, and includes a phone bridge. The customer FAQ repeats these hours for account managers.
+
+When you escalate, include the error code, the tenant id, the time in UTC, and whether a retry succeeded. Do not include the access token or the refresh token in the ticket.
