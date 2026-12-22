@@ -189,7 +189,7 @@ def display_documents(
         if metadata.get("row") is not None:
             print(f"Row:      {metadata.get('row')}")
         if scores is not None:
-            print(f"{score_label}:{scores[index-1]}")
+            print(f"{scores_label}:{scores[index-1]}")
         print("Content:")
         print(document.page_content.strip())
     
