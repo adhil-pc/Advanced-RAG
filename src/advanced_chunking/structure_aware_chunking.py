@@ -4,7 +4,7 @@ from pathlib import Path
 
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-PROJECT_ROOT=Path(__file__).resolve().parent[2]
+PROJECT_ROOT=Path(__file__).resolve().parent.parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
@@ -87,7 +87,7 @@ def demonstrate(documents, file_name:str) -> None:
     print_banner(f"Structure-aware chunks for {file_name}")
     chunk_number = 0
     for section in sections:
-        for chunk in chunk_for_section(sections, splitter):
+        for chunk in chunk_for_section(section, splitter):
             chunk_number+=1
             print(f"\n---Chunk {chunk_number} ({len(chunk)} characters.)")
             print(chunk)

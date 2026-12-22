@@ -60,7 +60,7 @@ def load_documents() -> list[Document]:
     documents=[]
 
     for path in sorted(DOCUMENT_DIR.iterdir()):
-        if not path.is_file or path.name.startswith("."):
+        if not path.is_file() or path.name.startswith("."):
             continue
 
         suffix=path.suffix.lower()
@@ -96,8 +96,8 @@ def load_documents() -> list[Document]:
 
     if not documents:
         raise FileNotFoundError(f"No documents were loaded from {DOCUMENT_DIR}")
-    print(f'Loaded {len(document)} documents parts from {DOCUMENT_DIR.name}/.')
-    return document
+    print(f'Loaded {len(documents)} documents parts from {DOCUMENT_DIR.name}/.')
+    return documents
 
 
 #Chunking
@@ -119,7 +119,7 @@ def split_documents(
         chunk.metadata=dict(chunk.metadata)
         file_name=chunk.metadata.get("file_name","document")
         chunk.metadata['chunk_index']=next_index.get(file_name,0)
-        next_index['file_name']=chunk.metadata['chunk_index']+1
+        next_index[file_name]=chunk.metadata['chunk_index']+1
 
     chunks = [chunk for chunk in chunks if chunk.page_content.strip()]
     print(f"Split those documents into {len(chunks)} chunks"
@@ -163,7 +163,7 @@ def load_faiss_store(folder=None):
 
 def display_documents(
         documents:list[Document],
-        scores: None,
+        scores: list[float] | None=None,
         scores_label: str="score",
         heading: str="Retrieved Documents",
 ) -> None:
@@ -177,17 +177,17 @@ def display_documents(
         metadata=document.metadata
 
         print(f"\n--- Result {index}: {document_label(document)}")
-        print(f"Title:        {metadata.get("title","untitled")}")
-        print(f"Department:   {metadata.get("department","n/a")}")
-        print(f"Type:         {metadata.get("document_type","n/a")}")
-        print(f"Year:         {metadata.get("year","n/a")}")
-        print(f"Category:     {metadata.get("category","n/a")}")
-        print(f"Source:       {metadata.get("source","n/a")}")
+        print(f"Title:        {metadata.get('title','untitled')}")
+        print(f"Department:   {metadata.get('department','n/a')}")
+        print(f"Type:         {metadata.get('document_type','n/a')}")
+        print(f"Year:         {metadata.get('year','n/a')}")
+        print(f"Category:     {metadata.get('category','n/a')}")
+        print(f"Source:       {metadata.get('source','n/a')}")
 
         if metadata.get("page") is not None:
-            print(f"Page:     {metadata.get("page")}")
+            print(f"Page:     {metadata.get('page')}")
         if metadata.get("row") is not None:
-            print(f"Row:      {metadata.get("row")}")
+            print(f"Row:      {metadata.get('row')}")
         if scores is not None:
             print(f"{score_label}:{scores[index-1]}")
         print("Content:")
