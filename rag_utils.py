@@ -114,7 +114,7 @@ def split_documents(
     chunks = splitter.split_documents(documents)
 
     #Assign a sequential chunk index seperately for each source document.
-    next_index=dict[str, int] = {}
+    next_index:dict[str, int] = {}
     for chunk in chunks:
         chunk.metadata=dict(chunk.metadata)
         file_name=chunk.metadata.get("file_name","document")

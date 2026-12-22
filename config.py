@@ -14,7 +14,7 @@ FAISS_INDEX_DIR = PROJECT_ROOT/"faiss_index"
 #models
 CHAT_MODEL = "mistral"
 #Reasoning effort is none let us set temperature for repeatable run
-CHAT_REASONING_EFFORT="none"
+CHAT_REASONING_EFFORT=None
 EMBEDDING_MODEL="nomic-embed-text"
 
 #Reranking

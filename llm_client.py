@@ -21,7 +21,7 @@ def get_chat_model() -> ChatOllama:
                       temperature=0,
                       base_url=require_ollama_base_url(),
                       num_predict=1000, #max_token
-                      reasoning=CHAT_REASONING_EFFORT)
+                      reasoning=CHAT_REASONING_EFFORT,)
 
 def get_embeddings() -> OllamaEmbeddings:
     return OllamaEmbeddings(
@@ -65,7 +65,7 @@ def chat(prompt: str) -> str:
     text=message_text(response)
     if not text:
         raise RuntimeError(
-            "The model returned an empty response. Check the base URL and " 
+            "The model returned an empty response. Check the model and " 
             "run the script again"
         )
     return text
