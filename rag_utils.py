@@ -1,4 +1,6 @@
 import warnings
+import ollama
+from config import CHAT_MODEL
 warnings.filterwarnings(
     "ignore",
     message=r"'langchain-community' is being sunset",
@@ -160,6 +162,12 @@ def load_faiss_store(folder=None):
         get_embeddings(),
         allow_dangerous_deserialization=True,
     )
+
+def count_tokens(text:str) -> int:
+    res=ollama.generate(model=CHAT_MODEL,
+                        prompt=text,
+                        raw=True)
+    return res["prompt_eval_count"]
 
 def display_documents(
         documents:list[Document],
