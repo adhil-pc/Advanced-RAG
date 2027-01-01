@@ -1,4 +1,4 @@
-# Advanced RAG
+# Advanced RAG.
 
 A set of small, runnable Python scripts that show advanced Retrieval-Augmented Generation (RAG) techniques, one technique per script. Every script works on the same sample knowledge base (HR policies, a product guide, FAQs, finance data) so you can compare how each technique changes what gets retrieved and answered.
 
